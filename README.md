@@ -3,7 +3,7 @@
 Shared SLAC frontend theme and tooling config. Tailwind 4, Biome 2, TypeScript.
 
 ```bash
-bun add github:slaclab/slac-ui#v0.2.0
+bun add github:slaclab/slac-ui#v0.3.0
 ```
 
 ## Theme
