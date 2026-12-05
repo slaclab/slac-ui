@@ -97,10 +97,10 @@
   --popover-foreground: #dad7cb;
   --primary: #b1040e;
   --primary-foreground: #dad7cb;
-  --secondary: oklch(0.269 0 0);
+  --secondary: #33363a;
   --secondary-foreground: #dad7cb;
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
+  --muted: #33363a;
+  --muted-foreground: oklch(0.75 0 0);
   --accent: #53565a;
   --accent-foreground: #dad7cb;
   --destructive: oklch(0.704 0.191 22.216);
