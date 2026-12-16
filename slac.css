@@ -36,6 +36,7 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
+  --color-chart-6: var(--chart-6);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
@@ -71,11 +72,12 @@
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
   --ring: #b1040e;
-  --chart-1: #e98300;
-  --chart-2: #007c92;
-  --chart-3: #175e54;
-  --chart-4: #fedd5c;
-  --chart-5: #e04f39;
+  --chart-1: #007c92; /* Lagunita */
+  --chart-2: #bb6803; /* Poppy */
+  --chart-3: #63478b; /* Lavender */
+  --chart-4: #3c6600; /* Lime */
+  --chart-5: #f5624a; /* Spirited */
+  --chart-6: #279989; /* Palo Verde */
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: #b1040e;
@@ -107,11 +109,12 @@
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
   --ring: #b1040e;
-  --chart-1: #4298b5;
-  --chart-2: #279989;
-  --chart-3: #fedd5c;
-  --chart-4: #765e99;
-  --chart-5: #e98300;
+  --chart-1: #55c9e4; /* Lagunita */
+  --chart-2: #e98300; /* Poppy */
+  --chart-3: #9e82cb; /* Lavender */
+  --chart-4: #9fd86a; /* Lime */
+  --chart-5: #f4795b; /* Spirited */
+  --chart-6: #59b3a9; /* Palo Verde */
   --sidebar: #53565a;
   --sidebar-foreground: #dad7cb;
   --sidebar-primary: #b1040e;
