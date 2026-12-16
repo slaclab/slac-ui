@@ -65,11 +65,12 @@ Stanford's brand palette ([identity.stanford.edu](https://identity.stanford.edu/
 | `accent` | `#dad7cb` Fog | `#53565a` Cool Grey |
 | `background`, `card` | `oklch(1 0 0)` | `#25282b` |
 | `foreground` | `oklch(0.145 0 0)` | `#dad7cb` Fog |
-| `chart-1` | `#e98300` Poppy | `#4298b5` Sky |
-| `chart-2` | `#007c92` Lagunita | `#279989` Palo Verde |
-| `chart-3` | `#175e54` Palo Alto | `#fedd5c` Illuminating |
-| `chart-4` | `#fedd5c` Illuminating | `#765e99` Lavender |
-| `chart-5` | `#e04f39` Spirited | `#e98300` Poppy |
+| `chart-1` | `#007c92` Lagunita | `#55c9e4` Lagunita |
+| `chart-2` | `#bb6803` Poppy | `#e98300` Poppy |
+| `chart-3` | `#63478b` Lavender | `#9e82cb` Lavender |
+| `chart-4` | `#3c6600` Lime | `#9fd86a` Lime |
+| `chart-5` | `#f5624a` Spirited | `#f4795b` Spirited |
+| `chart-6` | `#279989` Palo Verde | `#59b3a9` Palo Verde |
 
 Logos are trademarks and are not distributed here.
 
